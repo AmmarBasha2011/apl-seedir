@@ -1,0 +1,20 @@
+{
+  "name": "seedir",
+  "package": "seedir",
+  "version": "1.0.0",
+  "title": "مكتبة seedir — مكتبة seedir للغة APL للغة APL",
+  "description": "مكتبة seedir للغة APL. كلمات عربية للغة APL تلف حزمة seedir.",
+  "entry": "seedir_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "seedir"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "seedir"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-seedir"
+}
