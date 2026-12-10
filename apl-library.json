@@ -3,7 +3,7 @@
  "package": "seedir",
  "version": "1.0.0",
  "title": "مكتبة seedir للغة APL",
- "description": "مكتبة seedir للغة APL. كلمات عربية للغة APL تلف حزمة seedir.",
+ "description": "رسم أشجار المجلدات نصيًا بأسماء عربية: الأنماط والقراءة.",
  "entry": "seedir_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
